@@ -1,0 +1,20 @@
+https://lasvegas.craigslist.org/mis/d/las-vegas-you-were-tcp-was-udp-we-met/7872458348.html
+
+You were TCP, I was UDP - We met at Port 80 (las vegas)
+
+You: Reliable, always making sure your packets arrived safely, insisting on that three-way handshake before we could even start talking.
+
+Me: Fast and loose, firing off datagrams without a care in the world.
+
+I remember that night at the data center. You kept asking "Did you get that? Did you get that?" after every single message, and honestly, it was kind of endearing. Sure, I thought your need for acknowledgment was a bit much, but there's something attractive about a protocol who actually cares if their data makes it through.
+
+I was probably too casual for you - I know you saw me dropping packets left and right and not even bothering to check if they arrived. But that's just who I am! I live in the moment, in real-time. You seemed so stressed about ordering and sequencing everything perfectly.
+I heard through the network stack that you're still single and looking for a connection-oriented relationship. I know we're fundamentally incompatible - you need guarantees and I'm all about that low-latency lifestyle - but maybe we could try again?
+
+I've been working on my reliability (installed some error correction), and I hear you've been experimenting with being more relaxed (something about "TCP fast open"?).
+
+If you're reading this and you remember that awkward moment when I sent you a packet and you responded with RST, maybe we could retry the handshake?
+
+Miss you more than a dropped packet in a video call.
+
+-UDP 💔
