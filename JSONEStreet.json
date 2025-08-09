@@ -1,0 +1,1570 @@
+{
+  "@lang": "en",
+  "html": [
+    {
+      "head": [
+        {
+          "@http-equiv": "Content-Type",
+          "@content": "text/html; charset=UTF-8"
+        },
+        {
+          "@name": "viewport",
+          "@content": "width=device-width, initial-scale=1"
+        },
+        {
+          "@name": "”robots”",
+          "@content": "”index,"
+        },
+        {
+          "@name": "description",
+          "@content": "Jayson E. Street referred to in the past as:  A 'notorious hacker' by FOX25 Boston, 'World Class Hacker' by National Geographic Breakthrough Series and described as a 'paunchy hacker' by Rolling Stone Magazine. He however prefers if people refer to him simply as a Hacker, Helper & Human."
+        },
+        {
+          "@rel": "canonical",
+          "@href": "https://jaysonestreet.com/"
+        },
+        {
+          "@href": "./Jayson E. Street Home_files/bootstrap.min.css",
+          "@rel": "stylesheet",
+          "@integrity": "sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x",
+          "@crossorigin": "anonymous"
+        },
+        {
+          "@rel": "stylesheet",
+          "@href": "./Jayson E. Street Home_files/custom.css"
+        },
+        {
+          "@rel": "shortcut icon",
+          "@type": "image/png",
+          "@href": "https://jaysonestreet.com/imgs/favicon.png"
+        },
+        {
+          "title": "Jayson E. Street Home"
+        }
+      ],
+      "comments": [
+        " Required meta tags ",
+        " Bootstrap CSS",
+        " Custom CSS "
+      ]
+    },
+    {
+      "body": [
+        {
+          "header": [
+            {
+              "@class": "navbar navbar-expand-sm navbar-dark bg-dark text-light fixed-top",
+              "nav": [
+                {
+                  "@class": "mx-auto d-sm-flex d-block flex-sm-nowrap",
+                  "div": [
+                    {
+                      "@class": "navbar-brand text-light",
+                      "@href": "https://jaysonestreet.com/index.php",
+                      "a": "Jayson"
+                    },
+                    {
+                      "@class": "navbar-toggler",
+                      "@type": "button",
+                      "@data-bs-toggle": "collapse",
+                      "@data-bs-target": "#navbarMainCollapse",
+                      "@aria-expanded": "false",
+                      "@aria-label": "Toggle navigation",
+                      "button": [
+                        {
+                          "@class": "navbar-toggler-icon text-light"
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "collapse navbar-collapse text-light text-center",
+                      "@id": "navbarMainCollapse",
+                      "div": [
+                        {
+                          "@class": "navbar-nav",
+                          "ul": [
+                            {
+                              "@class": "nav-item",
+                              "li": [
+                                {
+                                  "@class": "nav-link",
+                                  "@href": "https://jaysonestreet.com/about.php",
+                                  "a": "About"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "nav-item",
+                              "li": [
+                                {
+                                  "@class": "nav-link",
+                                  "@href": "https://jaysonestreet.com/training.php",
+                                  "a": "Training"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "nav-item",
+                              "li": [
+                                {
+                                  "@class": "nav-link",
+                                  "@href": "https://jaysonestreet.com/media.php",
+                                  "a": "Media"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "nav-item",
+                              "li": [
+                                {
+                                  "@class": "nav-link",
+                                  "@href": "https://jaysonestreet.com/schedule.php",
+                                  "a": "Schedule"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "nav-item",
+                              "li": [
+                                {
+                                  "@class": "nav-link",
+                                  "@href": "https://jaysonestreet.com/interests.php",
+                                  "a": "Things of Interest"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "nav-item",
+                              "li": [
+                                {
+                                  "@class": "nav-link",
+                                  "@href": "https://jaysonestreet.com/contact.php",
+                                  "a": "Contact Me"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "@class": "container bg-white pt-5",
+          "div": [
+            {
+              "@class": "row",
+              "div": [
+                {
+                  "@class": "col gx-0",
+                  "div": [
+                    {
+                      "@id": "carouselMain",
+                      "@class": "carousel slide carousel-fade",
+                      "@data-bs-ride": "carousel",
+                      "div": [
+                        {
+                          "@class": "carousel-indicators",
+                          "div": [
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "0"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "1"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "2"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "3"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "4",
+                              "@class": "active",
+                              "@aria-current": "true"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "5"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "6"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "7"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "8"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "9"
+                            },
+                            {
+                              "@type": "button",
+                              "@aria-label": "Next Image",
+                              "@data-bs-target": "#carouselMain",
+                              "@data-bs-slide-to": "10"
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "carousel-inner homeCarousel",
+                          "div": [
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/1x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "Hacker perspective"
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": [
+                                        "\"The perspective of a Hacker has gone into the negative. Where it's synonymous with criminal.",
+                                        {},
+                                        "Two hundred years ago you called us creators and you called us artist and you called us inventors.\""
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/2x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "Every company can be breached."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"Every company can be breached.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/3x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "Let's go rob a bank today."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"Let's go rob a bank today.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/4x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "I never let reality get in the way of me trying to accomplish something."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"I never let reality get in the way of me trying to accomplish something.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item active",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/5x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "I don't have to bypass your firewall if I can bypass your receptionist"
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"I don't have to bypass your firewall if I can bypass your receptionist\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/6x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "I equate hacking with security."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"I equate hacking with security.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/7x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "Every place that I tried to secure. I first assessed how I would steal from it."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"Every place that I tried to secure. I first assessed how I would steal from it.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/8x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "The end result is not just the fun you're going to have but people are going to be better protected because of it"
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"...The end result is not just the fun you're going to have but people are going to be better protected because of it.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/9x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "The beauty of this community is I may not know all this in one field but I know someone who does."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"The beauty of this community is I may not know all this in one field but I know someone who does.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "carousel-item",
+                              "div": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/10x800.webp",
+                                  "@class": "d-block w-100",
+                                  "@alt": "I don't do red team engagements, I create teachable moments."
+                                },
+                                {
+                                  "@class": "carousel-caption d-none d-md-block",
+                                  "div": [
+                                    {
+                                      "p": "\"I don't do red team engagements, I create teachable moments.\""
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "carousel-control-prev",
+                          "@type": "button",
+                          "@data-bs-target": "#carouselMain",
+                          "@data-bs-slide": "prev",
+                          "button": [
+                            {
+                              "@class": "carousel-control-prev-icon",
+                              "@aria-hidden": "true"
+                            },
+                            {
+                              "@class": "visually-hidden",
+                              "span": "Previous"
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "carousel-control-next",
+                          "@type": "button",
+                          "@data-bs-target": "#carouselMain",
+                          "@data-bs-slide": "next",
+                          "button": [
+                            {
+                              "@class": "carousel-control-next-icon",
+                              "@aria-hidden": "true"
+                            },
+                            {
+                              "@class": "visually-hidden",
+                              "span": "Next"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "comments": [
+                    " </div> "
+                  ]
+                }
+              ]
+            },
+            {
+              "@class": "row p-5",
+              "div": [
+                {
+                  "@class": "col-md-12",
+                  "div": [
+                    {
+                      "h1": "Jayson's Speaker Bio"
+                    },
+                    {},
+                    {
+                      "h2": "Jayson E. Street referred to in the past as:"
+                    },
+                    {},
+                    {
+                      "p": [
+                        "A \"notorious hacker\" by FOX25 Boston, \"World Class Hacker\" by National Geographic Breakthrough Series, a \"paunchy hacker\" by Rolling Stone Magazine and, as a \"Change Agent\" by the Director of Counter Intelligence at the Pentagon!",
+                        {},
+                        "He however prefers if people just refer to him simply as a Hacker, Helper & Human."
+                      ]
+                    },
+                    {
+                      "p": [
+                        "He's a Simulated Adversary for hire. The author of the \"Dissecting the hack: Series\" (which is currently required reading at 7 colleges in 4 countries that he knows of). Also the DEF CON Groups Global Ambassador.",
+                        {},
+                        "He's spoken at conferences & summits in over 50 countries such as DEF CON, Le Hack, GISEC, IT-Defense, SYSCAN and at several other 'CONs & colleges on a variety of Cyber Security/Hacking subjects. He also was asked to speak at the Pentagon on his revolutionary process of Situational Awareness training."
+                      ]
+                    },
+                    {
+                      "p": "He loves to explore the world & networks as much as he can. He has successfully robbed banks, hotels, government facilities, Biochemical companies, etc.. on five continents (Only successfully robbing the wrong bank in Lebanon once all others he was supposed to)!"
+                    },
+                    {
+                      "p": "*He is a highly carbonated speaker who has partaken of Pizza from Bulgaria to Brazil & China to The Canary Islands. He does not expect anybody to still be reading this far but if they are please note he was proud to be chosen as one of Time's persons of the year for 2006."
+                    },
+                    {
+                      "p": "A short video that explains me & what this site is about pretty\n          well!"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "@class": "container bg-white",
+              "div": [
+                {
+                  "@class": "row",
+                  "div": [
+                    {
+                      "@class": "col-lg-12 videoWrapper",
+                      "@style": "--aspect-ratio: 3 / 4;",
+                      "div": [
+                        {
+                          "@width": "640",
+                          "@height": "480",
+                          "@src": "./Jayson E. Street Home_files/02Vf3NjTPsI.html",
+                          "@title": "YouTube video player",
+                          "@allow": "accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row p-2",
+                  "div": [
+                    {
+                      "@class": "col-lg-12",
+                      "div": [
+                        {
+                          "h3": [
+                            {
+                              "@class": "bi bi-arrow-right-square",
+                              "i": "Here's The original story from FreeThink:"
+                            },
+                            {
+                              "@class": "cardLink",
+                              "@href": "https://www.freethink.com/shows/coded/season-3/penetration-testing",
+                              "@target": "_blank",
+                              "a": "Hacker Reveals How He Robs Banks"
+                            }
+                          ]
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {},
+            {},
+            {
+              "@class": "row row-cols-1 row-cols-sm-2 g-2 bg-light",
+              "div": [
+                {
+                  "@class": "col",
+                  "div": [
+                    {
+                      "@class": "card border-primary",
+                      "div": [
+                        {
+                          "@src": "./Jayson E. Street Home_files/wired.png",
+                          "@height": "200rem",
+                          "@class": "card-img-top",
+                          "@alt": "Q & A with Wired Magazine"
+                        },
+                        {
+                          "@class": "card-body",
+                          "div": [
+                            {
+                              "@class": "card-text",
+                              "p": "Hacker and expert security consultant Jayson E. Street joins WIRED to answer your penetration test questions from Twitter."
+                            },
+                            {
+                              "@class": "card-text"
+                            },
+                            {
+                              "@href": "https://youtu.be/6i-84wqc_qU?si=Ze791ros-_cfcNvP",
+                              "@class": "btn btn-dark",
+                              "a": "Preview"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "col",
+                  "div": [
+                    {
+                      "@class": "card border-primary",
+                      "div": [
+                        {
+                          "@src": "./Jayson E. Street Home_files/ngx800.webp",
+                          "@height": "200rem",
+                          "@class": "card-img-top",
+                          "@alt": "short trailer from the NatGeo episode"
+                        },
+                        {
+                          "@class": "card-body",
+                          "div": [
+                            {
+                              "@class": "card-text",
+                              "p": "See a short trailer from the NatGeo episode. You can also now find Season 2 Episode 2 of Breakthrough on Disney +. (Which I believe according to Disney Canon that makes me a Hacker Prince!) 😊"
+                            },
+                            {
+                              "@class": "card-text"
+                            },
+                            {
+                              "@href": "https://youtu.be/wxK9diRYoqk",
+                              "@class": "btn btn-dark",
+                              "a": "Preview"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "@class": "container bg-white",
+              "div": [
+                {
+                  "@class": "col",
+                  "div": [
+                    {
+                      "@class": "row row-cols-1 row-cols-sm-2 g-2 bg-light",
+                      "div": [
+                        {
+                          "@class": "col",
+                          "div": [
+                            {
+                              "@target": "_blank",
+                              "@href": "https://ir0nin.com/",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/ix800.webp",
+                                  "@height": "200rem",
+                                  "@alt": "iR0nin.com"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {},
+                        {},
+                        {
+                          "@class": "col",
+                          "div": [
+                            {
+                              "@target": "_blank",
+                              "@href": "https://hackeradventures.world/",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/haw.png",
+                                  "@height": "200rem",
+                                  "@alt": "hackeradventures.world/"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "card-body",
+                          "div": [
+                            {},
+                            {},
+                            {},
+                            {}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row p-2",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {},
+                        {
+                          "h3": [
+                            {
+                              "@class": "bi bi-book"
+                            },
+                            "Jayson is the creator and author of The Dissecting the Hack Trilogy!"
+                          ]
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row row-cols-1 row-cols-md-3 g-4",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card h-100",
+                          "div": [
+                            {
+                              "@href": "https://www.amazon.com/Dissecting-Hack-F0rb1dd3n-Network-Revised/dp/1597495689/ref=sr_1_1?ie=UTF8&qid=1515368183&sr=8-1&keywords=dissecting+the+hack",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/fx200.webp",
+                                  "@class": "card-img-top",
+                                  "@height": "185px",
+                                  "@alt": "The F0rb1dd3n Network book"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@class": "cardLink",
+                                      "@href": "https://www.amazon.com/Dissecting-Hack-F0rb1dd3n-Network-Revised/dp/1597495689/ref=sr_1_1?ie=UTF8&qid=1515368183&sr=8-1&keywords=dissecting+the+hack",
+                                      "@target": "_blank",
+                                      "a": "The F0rb1dd3n Network"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card h-100",
+                          "div": [
+                            {
+                              "@href": "https://www.amazon.com/Dissecting-Hack-V3rb0t3n-Jayson-Street/dp/0128042788/ref=sr_1_2?ie=UTF8&qid=1515368183&sr=8-2&keywords=dissecting+the+hack",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/vx200.webp",
+                                  "@class": "card-img-top",
+                                  "@height": "185px",
+                                  "@alt": "The V3rb0t3n Network book"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@class": "cardLink",
+                                      "@href": "https://www.amazon.com/Dissecting-Hack-V3rb0t3n-Jayson-Street/dp/0128042788/ref=sr_1_2?ie=UTF8&qid=1515368183&sr=8-2&keywords=dissecting+the+hack",
+                                      "@target": "_blank",
+                                      "a": "The V3rb0t3n Network"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card h-100",
+                          "div": [
+                            {
+                              "@href": "https://1nt3rd1t3.com/",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/cs1x200.webp",
+                                  "@class": "card-img-top",
+                                  "@height": "185px",
+                                  "@alt": "The 1nt3rd1t3 Network"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@class": "cardLink",
+                                      "@href": "https://1nt3rd1t3.com/",
+                                      "@target": "_blank",
+                                      "a": "The 1nt3rd1t3 Network"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {},
+                {
+                  "@class": "row p-2",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {},
+                        {
+                          "h3": [
+                            {
+                              "@class": "bi bi-journals"
+                            },
+                            "Jayson has also contributed to these books"
+                          ]
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row row-cols-1 row-cols-md-4 g-1",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card cardLinkSm",
+                          "div": [
+                            {
+                              "@href": "https://www.amazon.com/Tribe-Hackers-Cybersecurity-Advice-World-dp-1119643376/dp/1119643376/ref=mt_paperback",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/tohx150.webp",
+                                  "@class": "card-img-top",
+                                  "@alt": "Tribe of Hackers"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@href": "https://www.amazon.com/Tribe-Hackers-Cybersecurity-Advice-World-dp-1119643376/dp/1119643376/ref=mt_paperback",
+                                      "@target": "_blank",
+                                      "a": "Tribe of Hackers"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "@class": "card-text",
+                                  "p": [
+                                    {
+                                      "@href": "https://www.amazon.com/Tribe-Hackers-Cybersecurity-Advice-World-dp-1119643376/dp/1119643376/ref=mt_paperback",
+                                      "@target": "_blank",
+                                      "a": "Tribe of Hackers: Cybersecurity Advice from the Best Hackers in the World Paperback"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card h-100 cardLinkSm",
+                          "div": [
+                            {
+                              "@href": "https://www.amazon.com/Tribe-Hackers-Red-Team-Cybersecurity/dp/1119643325/ref=dp_rm_img_0",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/tohrtx150.webp",
+                                  "@class": "card-img-top",
+                                  "@alt": "Tribe of Hackers Red Team:"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@href": "https://www.amazon.com/Tribe-Hackers-Red-Team-Cybersecurity/dp/1119643325/ref=dp_rm_img_0",
+                                      "@target": "_blank",
+                                      "a": "Tribe of Hackers Red Team:"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "@class": "card-text",
+                                  "p": [
+                                    {
+                                      "@href": "https://www.amazon.com/Tribe-Hackers-Red-Team-Cybersecurity/dp/1119643325/ref=dp_rm_img_0",
+                                      "@target": "_blank",
+                                      "a": "Tribe of Hackers Red Team: Tribal Knowledge from the Best in Offensive Cybersecurity"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card h-100 cardLinkSm",
+                          "div": [
+                            {
+                              "@href": "https://www.amazon.com/Tribe-Hackers-Blue-Team-Cybersecurity/dp/1119643414/",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/tohbtx150.webp",
+                                  "@class": "card-img-top",
+                                  "@alt": "Tribe of Hackers Blue Team:"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@href": "https://www.amazon.com/Tribe-Hackers-Blue-Team-Cybersecurity/dp/1119643414/",
+                                      "@target": "_blank",
+                                      "a": "Tribe of Hackers Blue Team:"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "@class": "card-text",
+                                  "p": [
+                                    {
+                                      "@href": "https://www.amazon.com/Tribe-Hackers-Blue-Team-Cybersecurity/dp/1119643414/",
+                                      "@target": "_blank",
+                                      "a": "Tribe of Hackers Blue Team: Tribal Knowledge from the Best in Defensive Cybersecurity"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@class": "card h-100 cardLinkSm",
+                          "div": [
+                            {
+                              "@href": "https://www.amazon.com/Red-Team-Succeed-Thinking-Enemy/dp/0465048943",
+                              "@target": "_blank",
+                              "a": [
+                                {
+                                  "@src": "./Jayson E. Street Home_files/rtx150.webp",
+                                  "@class": "card-img-top",
+                                  "@alt": "Red Team"
+                                }
+                              ]
+                            },
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": [
+                                    {
+                                      "@href": "https://www.amazon.com/Red-Team-Succeed-Thinking-Enemy/dp/0465048943",
+                                      "@target": "_blank",
+                                      "a": "RedTeam:"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "@class": "card-text",
+                                  "p": [
+                                    {
+                                      "@href": "https://www.amazon.com/Red-Team-Succeed-Thinking-Enemy/dp/0465048943",
+                                      "@target": "_blank",
+                                      "a": "Red Team: How to Succeed By Thinking Like the Enemy"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {},
+                {
+                  "@class": "card mb-3 text-light mybluebg",
+                  "div": [
+                    {
+                      "@class": "row no-gutters",
+                      "div": [
+                        {
+                          "@class": "col-md-4",
+                          "div": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/cs2x200.webp",
+                              "@class": "card-img",
+                              "@alt": "Coming soon, Stay tuned"
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "col-md-8",
+                          "div": [
+                            {
+                              "@class": "card-body",
+                              "div": [
+                                {
+                                  "@class": "card-title",
+                                  "h5": "Also stay tuned for"
+                                },
+                                {
+                                  "@class": "card-text",
+                                  "p": [
+                                    "\"#HackerAdventures",
+                                    {},
+                                    "(A Nomadic Hackers Travel Guide)\"",
+                                    {},
+                                    {},
+                                    "Based off the #HackerAdventures found on hackeradventures.world\n\ncoming in 202?"
+                                  ]
+                                },
+                                {
+                                  "@class": "card-text cardLinkSm",
+                                  "p": [
+                                    {
+                                      "@href": "https://hackeradventures.world/",
+                                      "@target": "_blank",
+                                      "a": [
+                                        {
+                                          "@class": "bi bi-box-arrow-right"
+                                        },
+                                        "#HackerAdventures!"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {},
+                        {
+                          "h3": [
+                            {
+                              "@class": "bi bi-emoji-wink"
+                            },
+                            "Jayson's #HackerAdventures & Antics embellished & enhanced in comic book form!"
+                          ]
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "card-group",
+                  "div": [
+                    {
+                      "@class": "card",
+                      "div": [
+                        {
+                          "@href": "https://hackerstrip.wordpress.com/2017/03/06/jayson-takes-a-byte-out-of-the-big-appl3/",
+                          "@target": "_blank",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/cover2x200.webp",
+                              "@class": "card-img-top",
+                              "@alt": "Jayson takes a Byte out of the Big Appl3"
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "card-body bg-light",
+                          "div": [
+                            {
+                              "@class": "card-title cardLinkSm",
+                              "h5": [
+                                {
+                                  "@href": "https://hackerstrip.wordpress.com/2017/03/06/jayson-takes-a-byte-out-of-the-big-appl3/",
+                                  "@target": "_blank",
+                                  "a": "Jayson takes a Byte out of the Big Appl3"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "card",
+                      "div": [
+                        {
+                          "@href": "https://hackerstrip.wordpress.com/2017/02/28/thebeirut-bank-job/",
+                          "@target": "_blank",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/cover1x200.webp",
+                              "@class": "card-img-top",
+                              "@alt": "The Beirut Bank Job"
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "card-body bg-light",
+                          "div": [
+                            {
+                              "@class": "card-title cardLinkSm",
+                              "h5": [
+                                {
+                                  "@href": "https://hackerstrip.wordpress.com/2017/02/28/thebeirut-bank-job/",
+                                  "@target": "_blank",
+                                  "a": "The Beirut Bank Job"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "card",
+                      "div": [
+                        {
+                          "@href": "https://hackerstrip.wordpress.com/2017/03/09/hs3/",
+                          "@target": "_blank",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/cover3x200.webp",
+                              "@class": "card-img-top",
+                              "@alt": "Jayson & The Briefcase of D00M!!!!"
+                            }
+                          ]
+                        },
+                        {
+                          "@class": "card-body bg-light",
+                          "div": [
+                            {
+                              "@class": "card-title cardLinkSm",
+                              "h5": [
+                                {
+                                  "@href": "https://hackerstrip.wordpress.com/2017/03/09/hs3/",
+                                  "@target": "_blank",
+                                  "a": "Jayson & The Briefcase of D00M!!!!"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {},
+                        {
+                          "h3": [
+                            {
+                              "@class": "bi bi-images"
+                            },
+                            "Profile Pics"
+                          ]
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "p": "The following pictures can be used as speaker profile pics. (Available for use under the Creative Commons License CC BY-SA 4.0)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row p-1 profilePics",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@target": "_blank",
+                          "@href": "https://jaysonestreet.com/imgs/nl.webp",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/nlx200.webp",
+                              "@alt": "PIC"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@target": "_blank",
+                          "@href": "https://jaysonestreet.com/imgs/JES1.webp",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/JES1x200.webp",
+                              "@alt": "PIC"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@target": "_blank",
+                          "@href": "https://jaysonestreet.com/imgs/JES.webp",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/JESx200.webp",
+                              "@alt": "PIC"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row p-2 profilePics mb-2",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@target": "_blank",
+                          "@href": "https://jaysonestreet.com/imgs/JES5.webp",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/JES5x200.webp",
+                              "@alt": "PIC"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@target": "_blank",
+                          "@href": "https://jaysonestreet.com/imgs/JES3.webp",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/JES3x200.webp",
+                              "@alt": "PIC"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "@class": "col",
+                      "div": [
+                        {
+                          "@target": "_blank",
+                          "@href": "https://jaysonestreet.com/imgs/jes.GIF",
+                          "a": [
+                            {
+                              "@src": "./Jayson E. Street Home_files/jesx200.gif",
+                              "@alt": "Animated Profile"
+                            },
+                            "Animated Headshot"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "div": [
+                    {
+                      "@target": "_blank",
+                      "@href": "https://jaysonestreet.com/imgs/lol.jpg",
+                      "a": [
+                        {
+                          "@src": "./Jayson E. Street Home_files/clear.jpg",
+                          "@alt": "or",
+                          "@class": "right"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {},
+                {},
+                {},
+                {
+                  "@class": "row bg-light p-2",
+                  "div": [
+                    {
+                      "@class": "d-grid gap-2 col-6 mx-auto",
+                      "div": [
+                        {
+                          "p": "For all other converstaions... Just press this nice red button!"
+                        },
+                        {
+                          "@href": "https://jaysonestreet.com/contact.php",
+                          "@class": "btn btn-danger",
+                          "@role": "button",
+                          "@data-bs-toggle": "button",
+                          "a": "Contact Me?"
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "row",
+                  "div": [
+                    {
+                      "@class": "col",
+                      "div": [
+                        {},
+                        {
+                          "h3": [
+                            {
+                              "@class": "bi bi-person-lines-fill"
+                            },
+                            "How to keep in touch:"
+                          ]
+                        },
+                        {}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@class": "card-group text-white",
+                  "div": [
+                    {
+                      "@class": "card",
+                      "div": [
+                        {
+                          "@class": "card-body myltblbg",
+                          "div": [
+                            {
+                              "@class": "card-title",
+                              "h5": "Twitter"
+                            },
+                            {},
+                            {
+                              "@class": "card-text",
+                              "p": [
+                                {
+                                  "@href": "https://twitter.com/jaysonstreet",
+                                  "@class": "btn bi bi-twitter",
+                                  "a": "Follow Me!"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "comments": [
+                        " <img class=\"card-img-top\" src=\"/imgs/200x32trans.webp\" alt=\"Card image cap\"> "
+                      ]
+                    },
+                    {
+                      "@class": "card",
+                      "div": [
+                        {
+                          "@class": "card-body myltblbg",
+                          "div": [
+                            {
+                              "@class": "card-title",
+                              "h5": "Cameo"
+                            },
+                            {},
+                            {
+                              "@class": "card-text",
+                              "p": [
+                                {
+                                  "@href": "https://www.cameo.com/jaysonestreet",
+                                  "@class": "btn bi bi-app",
+                                  "a": "Book Me!"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "comments": [
+                        " <img class=\"card-img-top\" src=\"/imgs/200x32trans.webp\" alt=\"Card image cap\"> "
+                      ]
+                    },
+                    {
+                      "@class": "card",
+                      "div": [
+                        {
+                          "@class": "card-body myltblbg",
+                          "div": [
+                            {
+                              "@class": "card-title",
+                              "h5": "LinkedIn"
+                            },
+                            {},
+                            {
+                              "@class": "card-text",
+                              "p": [
+                                {
+                                  "@href": "https://www.linkedin.com/in/jstreet",
+                                  "@class": "btn bi bi-linkedin",
+                                  "a": "Connect with Me!"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "comments": [
+                        " <img class=\"card-img-top\" src=\"/imgs/200x32trans.webp\" alt=\"Card image cap\"> "
+                      ]
+                    }
+                  ]
+                },
+                {},
+                {},
+                {
+                  "@class": "row bg-light",
+                  "div": [
+                    {},
+                    {
+                      "@class": "col-lg-6 bg-light",
+                      "div": [
+                        {
+                          "footer": [
+                            {
+                              "strong": "Copyright © Jayson E. Street 2022"
+                            },
+                            {},
+                            "Website:",
+                            {
+                              "@href": "https://devinstuff.com/",
+                              "a": "DevinStuff.com"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "@src": "./Jayson E. Street Home_files/bootstrap.bundle.min.js",
+                  "@integrity": "sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4",
+                  "@crossorigin": "anonymous"
+                },
+                {
+                  "@rel": "stylesheet",
+                  "@href": "./Jayson E. Street Home_files/bootstrap-icons.css"
+                },
+                {
+                  "@src": "./Jayson E. Street Home_files/jquery-3.6.0.min.js",
+                  "@integrity": "sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=",
+                  "@crossorigin": "anonymous"
+                },
+                {
+                  "@type": "text/javascript",
+                  "@src": "./Jayson E. Street Home_files/navstyle.inc.js"
+                },
+                {
+                  "@class": "fixedPi",
+                  "div": [
+                    {
+                      "@href": "https://jaysonestreet.com/403.html",
+                      "a": "Ï€"
+                    }
+                  ]
+                }
+              ],
+              "comments": [
+                " Option 1: Bootstrap Bundle with Popper ",
+                " testing move to footer ",
+                "  testing move to footer  "
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
