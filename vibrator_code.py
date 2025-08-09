@@ -1,3 +1,5 @@
+"""Shamelessly stolen from https://github.com/DualshockFun/DualshockFun"""
+
 import pygame
 import time
 
